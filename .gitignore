@@ -1,0 +1,33 @@
+# .gitignore
+
+# Entornos
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Secretos
+.env
+secrets/
+
+# Datos privados (póliza real)
+data/raw/
+data/ocr_output/
+# data/anonymized/
+# data/chunks/
+
+# Notebooks con datos sensibles
+notebooks/ocr_test.ipynb
+
+# Storage Qdrant
+qdrant_data/
+qdrant_storage/
+
+# Sistema operativo
+.DS_Store
+
+# Caches modelos
+.cache/
+
+uv.lock
+poetry.lock

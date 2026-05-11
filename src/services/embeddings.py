@@ -1,0 +1,4 @@
+from langchain_google_genai import GoogleGenerativeAIEmbeddings
+from src.config import EMBEDDING_MODEL
+
+embeddings_model_langchain = GoogleGenerativeAIEmbeddings(model=EMBEDDING_MODEL)

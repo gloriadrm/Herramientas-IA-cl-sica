@@ -1,0 +1,38 @@
+# Core
+python-dotenv
+pydantic
+
+# OCR
+pypdf
+azure-ai-documentintelligence
+
+# RAG: chunking + embeddings + vector store + LLM
+langchain
+langchain-core
+langchain-text-splitters
+langchain-qdrant
+langchain-google-genai
+langchain-openai
+qdrant-client
+openai
+
+# Backend
+fastapi
+uvicorn[standard]
+
+# Voz
+faster-whisper
+sounddevice
+numpy
+scipy
+edge-tts
+pydub
+audioop-lts
+
+# Dialogflow API
+google-cloud-dialogflow
+
+# Notebooks
+jupyterlab
+ipykernel
+pandas
